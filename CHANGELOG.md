@@ -1,5 +1,12 @@
 # Jurnal de modificări — ZICALA
 
+## 2.4.0 — 2026-11-29
+
+- Nou: fila „Ghicește sfârșitul” în „Jocul zilei”: 5 întrebări, fiecare cu începutul unui proverb și 4 variante de sfârșit (lungimi apropiate); după alegere se arată proverbul întreg. Runda zilei e aceeași pentru toți (sămânță din dată); „Altă rundă” aduce altele. Fără clasament: scorul se vede doar la sfârșitul rundei și nu se salvează; se păstrează doar marcajul „rezolvat azi” (✓), în cheia existentă `zicala.zg`.
+- Nou: „Card de partajat” la „Tras la sorți”: imagine PNG 1080×1350 desenată local pe `<canvas>` (proverb, traducerea în limba curentă dacă există, tema/culegerea), cu „Descarcă PNG” și, unde browserul permite partajarea de fișiere, „Partajează”. Nu se trimite nimic prin rețea. Partajarea de fișiere (`navigator.share` cu `files`) nu a putut fi verificată pe un dispozitiv real; descărcarea e testată.
+- Textele noi au toate cele 8 limbi (fr/it/es/pt/de/hu asistate de AI, neverificate de vorbitori nativi).
+- Teste noi: `tests/ghiceste-card.test.mjs`.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
