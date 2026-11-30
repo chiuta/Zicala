@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "zicala",
   "name": "ZICALA — proverbe românești",
-  "version": "2.3.3",
-  "updated": "2026-11-22",
+  "version": "2.3.4",
+  "updated": "2026-11-30",
   "description": "ZICALA: 550 de proverbe și zicători românești, căutare fără diacritice, proverbul zilei, tras la sorți, favorite. Fără cont, fără urmărire, offline.",
   "egress": [],
   "permissions": [
@@ -23,8 +23,8 @@
     "zicala.zn",
     "zicala.zs"
   ],
-  "sizeBytes": 5642813,
-  "sha256": "a94d57dcb35b862e3cf5a7fa35db8077a805377fe6026ff012b6efc605a45f5e",
+  "sizeBytes": 5664693,
+  "sha256": "e44abad97316a3d2eb92209f75ce90b63b932d25154bf40853e4ff6864ef1bcb",
   "csp": {
     "present": true,
     "directives": {
@@ -76,7 +76,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.1",
+    "version": "1.8.2",
     "modules": [
       "core",
       "store",
