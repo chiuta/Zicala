@@ -58,7 +58,7 @@ Descarga `index.html` y ábrelo en un navegador; no necesita servidor ni interne
 
 ## Licencia
 
-El proyecto se publica bajo la **licencia MIT** (véase el archivo `LICENSE`). Los textos de los proverbios tienen las fuentes descritas en la sección de fuentes.
+El proyecto se publica bajo la **licencia Apache-2.0** (véase el archivo `LICENSE`). Los textos de los proverbios tienen las fuentes descritas en la sección de fuentes.
 
 ## Historial / Changelog
 

@@ -58,7 +58,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg böngészőben; nincs szükség
 
 ## Licenc
 
-A projekt **MIT licenc** alatt jelent meg (lásd a `LICENSE` fájlt). A közmondások szövegeinek forrásait a források szakasz írja le.
+A projekt **Apache-2.0 licenc** alatt jelent meg (lásd a `LICENSE` fájlt). A közmondások szövegeinek forrásait a források szakasz írja le.
 
 ## Előzmények / Changelog
 

@@ -72,7 +72,7 @@ Descarcă `index.html` și deschide-l în browser; nu are nevoie de server sau d
 
 ## Licență
 
-Proiectul este publicat sub **licența MIT** (vezi fișierul `LICENSE`). Textele proverbelor au sursele descrise în secțiunea de surse.
+Proiectul este publicat sub **licența Apache-2.0** (vezi fișierul `LICENSE`). Textele proverbelor au sursele descrise în secțiunea de surse.
 
 ## Istoric / Changelog
 

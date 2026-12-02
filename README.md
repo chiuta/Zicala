@@ -70,7 +70,7 @@ Download `index.html` and open it in a browser; it needs no server or internet.
 
 ## License
 
-This project is released under the **MIT License** (see the `LICENSE` file). The proverb texts are sourced as described in the sources section.
+This project is released under the **Apache License 2.0** (see the `LICENSE` file). The proverb texts are sourced as described in the sources section.
 
 ## History / Changelog
 

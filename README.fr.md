@@ -58,7 +58,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; il n'a besoin ni de
 
 ## Licence
 
-Ce projet est publié sous **licence MIT** (voir le fichier `LICENSE`). Les textes des proverbes ont les sources décrites dans la section des sources.
+Ce projet est publié sous **licence Apache-2.0** (voir le fichier `LICENSE`). Les textes des proverbes ont les sources décrites dans la section des sources.
 
 ## Historique / Changelog
 

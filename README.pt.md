@@ -58,7 +58,7 @@ Descarregue `index.html` e abra-o no navegador; não precisa de servidor nem de 
 
 ## Licença
 
-O projeto é publicado sob a **licença MIT** (ver o ficheiro `LICENSE`). Os textos dos provérbios têm as fontes descritas na secção de fontes.
+O projeto é publicado sob a **licença Apache-2.0** (ver o ficheiro `LICENSE`). Os textos dos provérbios têm as fontes descritas na secção de fontes.
 
 ## Histórico / Changelog
 

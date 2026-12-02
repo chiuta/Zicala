@@ -58,7 +58,7 @@ Lade `index.html` herunter und öffne sie im Browser; sie benötigt weder Server
 
 ## Lizenz
 
-Das Projekt steht unter der **MIT-Lizenz** (siehe Datei `LICENSE`). Die Quellen der Sprichwort-Texte sind im Abschnitt zu den Quellen beschrieben.
+Das Projekt steht unter der **Apache-2.0-Lizenz** (siehe Datei `LICENSE`). Die Quellen der Sprichwort-Texte sind im Abschnitt zu den Quellen beschrieben.
 
 ## Verlauf / Changelog
 

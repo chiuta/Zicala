@@ -58,7 +58,7 @@ Scarica `index.html` e aprilo nel browser; non ha bisogno di server né di inter
 
 ## Licenza
 
-Il progetto è pubblicato con **licenza MIT** (vedi il file `LICENSE`). I testi dei proverbi hanno le fonti descritte nella sezione delle fonti.
+Il progetto è pubblicato con **licenza Apache-2.0** (vedi il file `LICENSE`). I testi dei proverbi hanno le fonti descritte nella sezione delle fonti.
 
 ## Cronologia / Changelog
 
