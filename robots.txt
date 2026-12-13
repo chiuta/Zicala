@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zicala.chiuta.ro/sitemap.xml

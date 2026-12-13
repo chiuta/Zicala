@@ -23,8 +23,8 @@
     "zicala.zn",
     "zicala.zs"
   ],
-  "sizeBytes": 5664693,
-  "sha256": "e44abad97316a3d2eb92209f75ce90b63b932d25154bf40853e4ff6864ef1bcb",
+  "sizeBytes": 5666069,
+  "sha256": "fe61e392c366e8cfd3236e396e42711b80ddec0fb83540a5c44cdf251b77fb73",
   "csp": {
     "present": true,
     "directives": {
@@ -76,7 +76,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
