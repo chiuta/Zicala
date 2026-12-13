@@ -29,6 +29,7 @@ ZICALA este o aplicație offline („fără frontiere”, trade-free): fără co
 - Favorite (★) și proverbe proprii (adăugare/ștergere), salvate local.
 - Export al favoritelor și adăugirilor într-un fișier text și import al aceluiași fișier (adaugă, nu înlocuiește).
 - „Copiază” pe fiecare proverb din listă; mărimea textului A− / A+ (4 trepte, memorată local); scurtături de tastatură: `/` pentru căutare, `R` pentru „Trage la sorți” (nu se declanșează când scrii într-un câmp).
+- **Anteriorul / Copiază lista (2.3.5):** „Anteriorul” (sau tasta `P`) revine la ultimele proverbe trase (până la 50; cel curent se întoarce în sac, nu se pierde); „Copiază lista” copiază lista filtrată, un proverb pe linie; `Esc` în căutare o golește. Texte noi în toate cele 8 limbi. Test: `node tests/istoric-lista.test.mjs`.
 - Tipărire: „Tipărește lista” (sau Ctrl/Cmd+P) tipărește toată lista filtrată curentă (de exemplu doar favoritele), alb-negru, fără butoane.
 - **Jocul zilei (2.0.0):** două jocuri generate zilnic, determinist, din cele 550 de proverbe — „Potrivire” (6 proverbe tăiate în două, de reunit) și „Cuvinte încrucișate” (grilă generată, cu indicii de tip proverb fără un cuvânt); „Altă rundă” aduce alte jocuri, rezolvarea zilei se bifează local.
 - **Înrudiri (2.0.0):** pentru fiecare proverb, același gând în celelalte 7 limbi și până la 3 proverbe apropiate ca sens, stabilite automat după traduceri — interpretare editorială, nu sursă paremiologică.

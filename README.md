@@ -30,6 +30,7 @@ ZICALA is an offline ("without borders", trade-free) application: no account, no
 - Favourites (★) and your own proverbs (add/delete), saved locally.
 - Export of favourites and additions to a text file and import of the same file (adds, does not replace).
 - "Copy" on every proverb in the list; text size A− / A+ (4 steps, remembered locally); keyboard shortcuts: `/` for search, `R` for "Draw at random" (not triggered while you are typing in a field).
+- **Previous / Copy list (2.3.5):** "Previous" (or `P`) returns to the last drawn proverbs (up to 50; the current one goes back into the bag, so nothing is lost); "Copy list" copies the currently filtered list, one proverb per line; `Esc` in the search box clears it. New texts in all 8 languages. Test: `node tests/istoric-lista.test.mjs`.
 - Printing: "Print list" (or Ctrl/Cmd+P) prints the whole currently filtered list (for example only the favourites), in black and white, without buttons.
 - For each proverb, a "SWOT / TOWS" panel (editorial interpretation, see below).
 
