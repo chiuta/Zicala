@@ -23,8 +23,8 @@
     "zicala.zn",
     "zicala.zs"
   ],
-  "sizeBytes": 5666069,
-  "sha256": "fe61e392c366e8cfd3236e396e42711b80ddec0fb83540a5c44cdf251b77fb73",
+  "sizeBytes": 5695660,
+  "sha256": "9e0750faa901b6c672d55f1b9c9c3582354286db6e06a4b8d75622ba1faed6cf",
   "csp": {
     "present": true,
     "directives": {
@@ -68,6 +68,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -87,6 +88,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -99,5 +101,16 @@
     "zf",
     "zm",
     "zs"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }

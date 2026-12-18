@@ -1,17 +1,28 @@
 {
-  "bundleKeys": [
-    "zf",
-    "zm",
-    "zs"
-  ],
-  "storageKeys": [
-    "lang",
-    "zicala.lang",
-    "zicala.probe",
-    "zicala.zf",
-    "zicala.zg",
-    "zicala.zm",
-    "zicala.zn",
-    "zicala.zs"
-  ]
+ "bundleKeys": [
+  "zf",
+  "zm",
+  "zs"
+ ],
+ "storageKeys": [
+  "lang",
+  "zicala.lang",
+  "zicala.probe",
+  "zicala.zf",
+  "zicala.zg",
+  "zicala.zm",
+  "zicala.zn",
+  "zicala.zs"
+ ],
+ "quality": {
+  "scores": {
+   "perf": 25,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
 }
