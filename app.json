@@ -23,13 +23,13 @@
     "zicala.zn",
     "zicala.zs"
   ],
-  "sizeBytes": 5697275,
-  "sha256": "4ad01356be6c276b8e2d43ee69de6f6ef7e67f02e12a4fc5b0e19d5f3a6788d2",
+  "sizeBytes": 5699713,
+  "sha256": "f0eaaf1e14ec533ad8357b3033f3135f63936b2c99712e5f2b09331580bc7e51",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×6",
+      "script-src": "sha256×7",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
