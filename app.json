@@ -23,8 +23,8 @@
     "zicala.zn",
     "zicala.zs"
   ],
-  "sizeBytes": 5701027,
-  "sha256": "f21dd5687f237fd8ebf3c4e6bdef008a6ce0a4c962b2d9bfbfa2b2fb07577292",
+  "sizeBytes": 5706028,
+  "sha256": "a77dc698bf814369741ff4a48b29d4264bc5f64211def618b090bdf2878a63f9",
   "csp": {
     "present": true,
     "directives": {
